@@ -1,0 +1,7 @@
+{
+  "name": "UNWE Smart Student",
+  "description": "A modern mobile-first student portal for UNWE with indoor navigation and AI assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
